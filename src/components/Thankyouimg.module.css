@@ -1,0 +1,10 @@
+.illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustrationimg img {
+  width: 100px;
+  height: auto;
+}
